@@ -12,7 +12,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file gridx/trade/v1/trade_events.proto.
  */
 export const file_gridx_trade_v1_trade_events: GenFile = /*@__PURE__*/
-  fileDesc("CiFncmlkeC90cmFkZS92MS90cmFkZV9ldmVudHMucHJvdG8SDmdyaWR4LnRyYWRlLnYxIvoCCg1UcmFkZUV4ZWN1dGVkEhAKCGV2ZW50X2lkGAEgASgJEhAKCHRyYWRlX2lkGAIgASgEEhQKDGJ1eV9vcmRlcl9pZBgDIAEoBBIVCg1zZWxsX29yZGVyX2lkGAQgASgEEhUKDWJ1eWVyX3VzZXJfaWQYDiABKAkSFgoOc2VsbGVyX3VzZXJfaWQYDyABKAkSGgoSYnV5ZXJfZ3JpZF96b25lX2lkGAcgASgNEhsKE3NlbGxlcl9ncmlkX3pvbmVfaWQYCCABKA0SFwoPZXhlY3V0aW9uX3ByaWNlGAkgASgDEhgKEGdyaWRfZmVlX3Blcl9rd2gYCiABKAMSEAoIcXVhbnRpdHkYCyABKAMSGQoRZ3JpZF9ydWxlX3ZlcnNpb24YDCABKA0SLwoLZXhlY3V0ZWRfYXQYDSABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wSgQIBRAGSgQIBhAHUghidXllcl9pZFIJc2VsbGVyX2lkQkpaSGdpdGh1Yi5jb20vcDJwLWVuZXJneS10cmFkaW5nLXBsYXRmb3JtL2dvLXNkay9nZW4vZ3JpZHgvdHJhZGUvdjE7dHJhZGV2MWIGcHJvdG8z", [file_google_protobuf_timestamp]);
+  fileDesc("CiFncmlkeC90cmFkZS92MS90cmFkZV9ldmVudHMucHJvdG8SDmdyaWR4LnRyYWRlLnYxIogDCg1UcmFkZUV4ZWN1dGVkEhAKCGV2ZW50X2lkGAEgASgJEhAKCHRyYWRlX2lkGAIgASgEEhUKDWJ1eWVyX3VzZXJfaWQYDiABKAkSFgoOc2VsbGVyX3VzZXJfaWQYDyABKAkSFwoPZXhlY3V0aW9uX3ByaWNlGAkgASgDEhgKEGdyaWRfZmVlX3Blcl9rd2gYCiABKAMSEAoIcXVhbnRpdHkYCyABKAMSGQoRZ3JpZF9ydWxlX3ZlcnNpb24YDCABKA0SLwoLZXhlY3V0ZWRfYXQYDSABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wEhUKDWJ1eWVyX2dyaWRfaWQYECABKAkSFgoOc2VsbGVyX2dyaWRfaWQYESABKAkSFAoMYnV5X29yZGVyX2lkGBIgASgJEhUKDXNlbGxfb3JkZXJfaWQYEyABKAlKBAgDEARKBAgEEAVKBAgFEAZKBAgGEAdKBAgHEAhKBAgIEAlSCGJ1eWVyX2lkUglzZWxsZXJfaWRCSlpIZ2l0aHViLmNvbS9wMnAtZW5lcmd5LXRyYWRpbmctcGxhdGZvcm0vZ28tc2RrL2dlbi9ncmlkeC90cmFkZS92MTt0cmFkZXYxYgZwcm90bzM", [file_google_protobuf_timestamp]);
 
 /**
  * @generated from message gridx.trade.v1.TradeExecuted
@@ -29,16 +29,6 @@ export type TradeExecuted = Message<"gridx.trade.v1.TradeExecuted"> & {
   tradeId: bigint;
 
   /**
-   * @generated from field: uint64 buy_order_id = 3;
-   */
-  buyOrderId: bigint;
-
-  /**
-   * @generated from field: uint64 sell_order_id = 4;
-   */
-  sellOrderId: bigint;
-
-  /**
    * @generated from field: string buyer_user_id = 14;
    */
   buyerUserId: string;
@@ -49,24 +39,14 @@ export type TradeExecuted = Message<"gridx.trade.v1.TradeExecuted"> & {
   sellerUserId: string;
 
   /**
-   * @generated from field: uint32 buyer_grid_zone_id = 7;
-   */
-  buyerGridZoneId: number;
-
-  /**
-   * @generated from field: uint32 seller_grid_zone_id = 8;
-   */
-  sellerGridZoneId: number;
-
-  /**
-   * Energy price paid to the seller, in micro-AED per kWh (1 AED = 1,000,000 micro-AED).
+   * Energy price paid to the seller
    *
    * @generated from field: int64 execution_price = 9;
    */
   executionPrice: bigint;
 
   /**
-   * Grid transfer fee charged to the buyer, in micro-AED per kWh (1 AED = 1,000,000 micro-AED).
+   * Grid transfer fee charged to the buyer
    *
    * @generated from field: int64 grid_fee_per_kwh = 10;
    */
@@ -88,6 +68,30 @@ export type TradeExecuted = Message<"gridx.trade.v1.TradeExecuted"> & {
    * @generated from field: google.protobuf.Timestamp executed_at = 13;
    */
   executedAt?: Timestamp | undefined;
+
+  /**
+   * @generated from field: string buyer_grid_id = 16;
+   */
+  buyerGridId: string;
+
+  /**
+   * @generated from field: string seller_grid_id = 17;
+   */
+  sellerGridId: string;
+
+  /**
+   * UUID
+   *
+   * @generated from field: string buy_order_id = 18;
+   */
+  buyOrderId: string;
+
+  /**
+   * UUID
+   *
+   * @generated from field: string sell_order_id = 19;
+   */
+  sellOrderId: string;
 };
 
 /**

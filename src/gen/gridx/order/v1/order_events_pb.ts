@@ -12,7 +12,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file gridx/order/v1/order_events.proto.
  */
 export const file_gridx_order_v1_order_events: GenFile = /*@__PURE__*/
-  fileDesc("CiFncmlkeC9vcmRlci92MS9vcmRlcl9ldmVudHMucHJvdG8SDmdyaWR4Lm9yZGVyLnYxIkMKCE1hcmtldElkEjcKE2RlbGl2ZXJ5X3Nsb3Rfc3RhcnQYASABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wIqoDCg1PcmRlckFjY2VwdGVkEhAKCGV2ZW50X2lkGAEgASgJEhAKCG9yZGVyX2lkGAIgASgEEg8KB3VzZXJfaWQYDiABKAkSKwoJbWFya2V0X2lkGAQgASgLMhguZ3JpZHgub3JkZXIudjEuTWFya2V0SWQSFAoMZ3JpZF96b25lX2lkGAUgASgNEiIKBHNpZGUYBiABKA4yFC5ncmlkeC5vcmRlci52MS5TaWRlEi0KCm9yZGVyX3R5cGUYByABKA4yGS5ncmlkeC5vcmRlci52MS5PcmRlclR5cGUSKwoGc3RhdHVzGAggASgOMhsuZ3JpZHgub3JkZXIudjEuT3JkZXJTdGF0dXMSDQoFcHJpY2UYCSABKAMSEAoIcXVhbnRpdHkYCiABKAMSGgoScmVtYWluaW5nX3F1YW50aXR5GAsgASgBEi4KCmV4cGlyZXNfYXQYDCABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wEi4KCmNyZWF0ZWRfYXQYDSABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wSgQIAxAEKjkKBFNpZGUSFAoQU0lERV9VTlNQRUNJRklFRBAAEgwKCFNJREVfQlVZEAESDQoJU0lERV9TRUxMEAIqPQoJT3JkZXJUeXBlEhoKFk9SREVSX1RZUEVfVU5TUEVDSUZJRUQQABIUChBPUkRFUl9UWVBFX0xJTUlUEAEqswEKC09yZGVyU3RhdHVzEhwKGE9SREVSX1NUQVRVU19VTlNQRUNJRklFRBAAEhQKEE9SREVSX1NUQVRVU19ORVcQARIhCh1PUkRFUl9TVEFUVVNfUEFSVElBTExZX0ZJTExFRBACEhcKE09SREVSX1NUQVRVU19GSUxMRUQQAxIaChZPUkRFUl9TVEFUVVNfQ0FOQ0VMTEVEEAQSGAoUT1JERVJfU1RBVFVTX0VYUElSRUQQBUJKWkhnaXRodWIuY29tL3AycC1lbmVyZ3ktdHJhZGluZy1wbGF0Zm9ybS9nby1zZGsvZ2VuL2dyaWR4L29yZGVyL3YxO29yZGVydjFiBnByb3RvMw", [file_google_protobuf_timestamp]);
+  fileDesc("CiFncmlkeC9vcmRlci92MS9vcmRlcl9ldmVudHMucHJvdG8SDmdyaWR4Lm9yZGVyLnYxIkMKCE1hcmtldElkEjcKE2RlbGl2ZXJ5X3Nsb3Rfc3RhcnQYASABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wIr8DCg1PcmRlckFjY2VwdGVkEhAKCGV2ZW50X2lkGAEgASgJEisKCW1hcmtldF9pZBgEIAEoCzIYLmdyaWR4Lm9yZGVyLnYxLk1hcmtldElkEiIKBHNpZGUYBiABKA4yFC5ncmlkeC5vcmRlci52MS5TaWRlEi0KCm9yZGVyX3R5cGUYByABKA4yGS5ncmlkeC5vcmRlci52MS5PcmRlclR5cGUSKwoGc3RhdHVzGAggASgOMhsuZ3JpZHgub3JkZXIudjEuT3JkZXJTdGF0dXMSDQoFcHJpY2UYCSABKAMSEAoIcXVhbnRpdHkYCiABKAMSLgoKZXhwaXJlc19hdBgMIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASLgoKY3JlYXRlZF9hdBgNIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASDwoHdXNlcl9pZBgOIAEoCRIRCglncmlkX3pvbmUYDyABKAkSEAoIb3JkZXJfaWQYECABKAlKBAgCEANKBAgDEARKBAgFEAZKBAgLEAxSDGdyaWRfem9uZV9pZFIScmVtYWluaW5nX3F1YW50aXR5In0KFE9yZGVyQ2FuY2VsUmVxdWVzdGVkEhAKCGV2ZW50X2lkGAEgASgJEhAKCG9yZGVyX2lkGAIgASgJEg8KB3VzZXJfaWQYAyABKAkSMAoMcmVxdWVzdGVkX2F0GAQgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcCo5CgRTaWRlEhQKEFNJREVfVU5TUEVDSUZJRUQQABIMCghTSURFX0JVWRABEg0KCVNJREVfU0VMTBACKlQKCU9yZGVyVHlwZRIaChZPUkRFUl9UWVBFX1VOU1BFQ0lGSUVEEAASFAoQT1JERVJfVFlQRV9MSU1JVBABEhUKEU9SREVSX1RZUEVfTUFSS0VUEAIqzgEKC09yZGVyU3RhdHVzEhwKGE9SREVSX1NUQVRVU19VTlNQRUNJRklFRBAAEhQKEE9SREVSX1NUQVRVU19ORVcQARIhCh1PUkRFUl9TVEFUVVNfUEFSVElBTExZX0ZJTExFRBACEhcKE09SREVSX1NUQVRVU19GSUxMRUQQAxIaChZPUkRFUl9TVEFUVVNfQ0FOQ0VMTEVEEAQSGAoUT1JERVJfU1RBVFVTX0VYUElSRUQQBRIZChVPUkRFUl9TVEFUVVNfUkVKRUNURUQQBkJKWkhnaXRodWIuY29tL3AycC1lbmVyZ3ktdHJhZGluZy1wbGF0Zm9ybS9nby1zZGsvZ2VuL2dyaWR4L29yZGVyL3YxO29yZGVydjFiBnByb3RvMw", [file_google_protobuf_timestamp]);
 
 /**
  * @generated from message gridx.order.v1.MarketId
@@ -41,24 +41,9 @@ export type OrderAccepted = Message<"gridx.order.v1.OrderAccepted"> & {
   eventId: string;
 
   /**
-   * @generated from field: uint64 order_id = 2;
-   */
-  orderId: bigint;
-
-  /**
-   * @generated from field: string user_id = 14;
-   */
-  userId: string;
-
-  /**
    * @generated from field: gridx.order.v1.MarketId market_id = 4;
    */
   marketId?: MarketId | undefined;
-
-  /**
-   * @generated from field: uint32 grid_zone_id = 5;
-   */
-  gridZoneId: number;
 
   /**
    * @generated from field: gridx.order.v1.Side side = 6;
@@ -76,7 +61,7 @@ export type OrderAccepted = Message<"gridx.order.v1.OrderAccepted"> & {
   status: OrderStatus;
 
   /**
-   * Limit price, in micro-AED per kWh (1 AED = 1,000,000 micro-AED).
+   * Limit price
    *
    * @generated from field: int64 price = 9;
    */
@@ -90,13 +75,6 @@ export type OrderAccepted = Message<"gridx.order.v1.OrderAccepted"> & {
   quantity: bigint;
 
   /**
-   * Unfilled quantity, in Wh (1 kWh = 1,000 Wh).
-   *
-   * @generated from field: double remaining_quantity = 11;
-   */
-  remainingQuantity: number;
-
-  /**
    * @generated from field: google.protobuf.Timestamp expires_at = 12;
    */
   expiresAt?: Timestamp | undefined;
@@ -105,6 +83,21 @@ export type OrderAccepted = Message<"gridx.order.v1.OrderAccepted"> & {
    * @generated from field: google.protobuf.Timestamp created_at = 13;
    */
   createdAt?: Timestamp | undefined;
+
+  /**
+   * @generated from field: string user_id = 14;
+   */
+  userId: string;
+
+  /**
+   * @generated from field: string grid_zone = 15;
+   */
+  gridZone: string;
+
+  /**
+   * @generated from field: string order_id = 16;
+   */
+  orderId: string;
 };
 
 /**
@@ -113,6 +106,38 @@ export type OrderAccepted = Message<"gridx.order.v1.OrderAccepted"> & {
  */
 export const OrderAcceptedSchema: GenMessage<OrderAccepted> = /*@__PURE__*/
   messageDesc(file_gridx_order_v1_order_events, 1);
+
+/**
+ * @generated from message gridx.order.v1.OrderCancelRequested
+ */
+export type OrderCancelRequested = Message<"gridx.order.v1.OrderCancelRequested"> & {
+  /**
+   * @generated from field: string event_id = 1;
+   */
+  eventId: string;
+
+  /**
+   * @generated from field: string order_id = 2;
+   */
+  orderId: string;
+
+  /**
+   * @generated from field: string user_id = 3;
+   */
+  userId: string;
+
+  /**
+   * @generated from field: google.protobuf.Timestamp requested_at = 4;
+   */
+  requestedAt?: Timestamp | undefined;
+};
+
+/**
+ * Describes the message gridx.order.v1.OrderCancelRequested.
+ * Use `create(OrderCancelRequestedSchema)` to create a new message.
+ */
+export const OrderCancelRequestedSchema: GenMessage<OrderCancelRequested> = /*@__PURE__*/
+  messageDesc(file_gridx_order_v1_order_events, 2);
 
 /**
  * @generated from enum gridx.order.v1.Side
@@ -153,6 +178,11 @@ export enum OrderType {
    * @generated from enum value: ORDER_TYPE_LIMIT = 1;
    */
   LIMIT = 1,
+
+  /**
+   * @generated from enum value: ORDER_TYPE_MARKET = 2;
+   */
+  MARKET = 2,
 }
 
 /**
@@ -194,6 +224,11 @@ export enum OrderStatus {
    * @generated from enum value: ORDER_STATUS_EXPIRED = 5;
    */
   EXPIRED = 5,
+
+  /**
+   * @generated from enum value: ORDER_STATUS_REJECTED = 6;
+   */
+  REJECTED = 6,
 }
 
 /**

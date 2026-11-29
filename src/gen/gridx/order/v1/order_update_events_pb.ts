@@ -14,7 +14,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file gridx/order/v1/order_update_events.proto.
  */
 export const file_gridx_order_v1_order_update_events: GenFile = /*@__PURE__*/
-  fileDesc("CihncmlkeC9vcmRlci92MS9vcmRlcl91cGRhdGVfZXZlbnRzLnByb3RvEg5ncmlkeC5vcmRlci52MSKMAgoMT3JkZXJVcGRhdGVkEhAKCGV2ZW50X2lkGAEgASgJEjMKCmV2ZW50X3R5cGUYAiABKA4yHy5ncmlkeC5vcmRlci52MS5PcmRlclVwZGF0ZVR5cGUSEAoIb3JkZXJfaWQYAyABKAQSKwoGc3RhdHVzGAQgASgOMhsuZ3JpZHgub3JkZXIudjEuT3JkZXJTdGF0dXMSGgoScmVtYWluaW5nX3F1YW50aXR5GAUgASgDEi4KCnVwZGF0ZWRfYXQYBiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wEg8KB3VzZXJfaWQYByABKAkSGQoRb3JpZ2luYWxfcXVhbnRpdHkYCCABKAMq2QEKD09yZGVyVXBkYXRlVHlwZRIhCh1PUkRFUl9VUERBVEVfVFlQRV9VTlNQRUNJRklFRBAAEh0KGU9SREVSX1VQREFURV9UWVBFX1VQREFURUQQARImCiJPUkRFUl9VUERBVEVfVFlQRV9QQVJUSUFMTFlfRklMTEVEEAISHAoYT1JERVJfVVBEQVRFX1RZUEVfRklMTEVEEAMSHwobT1JERVJfVVBEQVRFX1RZUEVfQ0FOQ0VMTEVEEAQSHQoZT1JERVJfVVBEQVRFX1RZUEVfRVhQSVJFRBAFQkpaSGdpdGh1Yi5jb20vcDJwLWVuZXJneS10cmFkaW5nLXBsYXRmb3JtL2dvLXNkay9nZW4vZ3JpZHgvb3JkZXIvdjE7b3JkZXJ2MWIGcHJvdG8z", [file_google_protobuf_timestamp, file_gridx_order_v1_order_events]);
+  fileDesc("CihncmlkeC9vcmRlci92MS9vcmRlcl91cGRhdGVfZXZlbnRzLnByb3RvEg5ncmlkeC5vcmRlci52MSLYAgoMT3JkZXJVcGRhdGVkEhAKCGV2ZW50X2lkGAEgASgJEjMKCmV2ZW50X3R5cGUYAiABKA4yHy5ncmlkeC5vcmRlci52MS5PcmRlclVwZGF0ZVR5cGUSKwoGc3RhdHVzGAQgASgOMhsuZ3JpZHgub3JkZXIudjEuT3JkZXJTdGF0dXMSGgoScmVtYWluaW5nX3F1YW50aXR5GAUgASgDEi4KCnVwZGF0ZWRfYXQYBiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wEg8KB3VzZXJfaWQYByABKAkSGQoRb3JpZ2luYWxfcXVhbnRpdHkYCCABKAMSEQoJb3JkZXJfc2VxGAkgASgEEjEKBnJlYXNvbhgKIAEoDjIhLmdyaWR4Lm9yZGVyLnYxLk9yZGVyVXBkYXRlUmVhc29uEhAKCG9yZGVyX2lkGAsgASgJSgQIAxAEKvkBCg9PcmRlclVwZGF0ZVR5cGUSIQodT1JERVJfVVBEQVRFX1RZUEVfVU5TUEVDSUZJRUQQABIdChlPUkRFUl9VUERBVEVfVFlQRV9VUERBVEVEEAESJgoiT1JERVJfVVBEQVRFX1RZUEVfUEFSVElBTExZX0ZJTExFRBACEhwKGE9SREVSX1VQREFURV9UWVBFX0ZJTExFRBADEh8KG09SREVSX1VQREFURV9UWVBFX0NBTkNFTExFRBAEEh0KGU9SREVSX1VQREFURV9UWVBFX0VYUElSRUQQBRIeChpPUkRFUl9VUERBVEVfVFlQRV9SRUpFQ1RFRBAGKsQCChFPcmRlclVwZGF0ZVJlYXNvbhIjCh9PUkRFUl9VUERBVEVfUkVBU09OX1VOU1BFQ0lGSUVEEAASJAogT1JERVJfVVBEQVRFX1JFQVNPTl9VU0VSX1JFUVVFU1QQARIkCiBPUkRFUl9VUERBVEVfUkVBU09OX05PX0xJUVVJRElUWRACEiUKIU9SREVSX1VQREFURV9SRUFTT05fSU9DX1JFTUFJTkRFUhADEiIKHk9SREVSX1VQREFURV9SRUFTT05fU0xPVF9FTkRFRBAEEiUKIU9SREVSX1VQREFURV9SRUFTT05fT1JERVJfRVhQSVJFRBAFEiUKIU9SREVSX1VQREFURV9SRUFTT05fSU5WQUxJRF9PUkRFUhAGEiUKIU9SREVSX1VQREFURV9SRUFTT05fVU5LTk9XTl9PUkRFUhAHQkpaSGdpdGh1Yi5jb20vcDJwLWVuZXJneS10cmFkaW5nLXBsYXRmb3JtL2dvLXNkay9nZW4vZ3JpZHgvb3JkZXIvdjE7b3JkZXJ2MWIGcHJvdG8z", [file_google_protobuf_timestamp, file_gridx_order_v1_order_events]);
 
 /**
  * @generated from message gridx.order.v1.OrderUpdated
@@ -29,11 +29,6 @@ export type OrderUpdated = Message<"gridx.order.v1.OrderUpdated"> & {
    * @generated from field: gridx.order.v1.OrderUpdateType event_type = 2;
    */
   eventType: OrderUpdateType;
-
-  /**
-   * @generated from field: uint64 order_id = 3;
-   */
-  orderId: bigint;
 
   /**
    * @generated from field: gridx.order.v1.OrderStatus status = 4;
@@ -59,6 +54,21 @@ export type OrderUpdated = Message<"gridx.order.v1.OrderUpdated"> & {
    * @generated from field: int64 original_quantity = 8;
    */
   originalQuantity: bigint;
+
+  /**
+   * @generated from field: uint64 order_seq = 9;
+   */
+  orderSeq: bigint;
+
+  /**
+   * @generated from field: gridx.order.v1.OrderUpdateReason reason = 10;
+   */
+  reason: OrderUpdateReason;
+
+  /**
+   * @generated from field: string order_id = 11;
+   */
+  orderId: string;
 };
 
 /**
@@ -101,6 +111,11 @@ export enum OrderUpdateType {
    * @generated from enum value: ORDER_UPDATE_TYPE_EXPIRED = 5;
    */
   EXPIRED = 5,
+
+  /**
+   * @generated from enum value: ORDER_UPDATE_TYPE_REJECTED = 6;
+   */
+  REJECTED = 6,
 }
 
 /**
@@ -108,4 +123,55 @@ export enum OrderUpdateType {
  */
 export const OrderUpdateTypeSchema: GenEnum<OrderUpdateType> = /*@__PURE__*/
   enumDesc(file_gridx_order_v1_order_update_events, 0);
+
+/**
+ * @generated from enum gridx.order.v1.OrderUpdateReason
+ */
+export enum OrderUpdateReason {
+  /**
+   * @generated from enum value: ORDER_UPDATE_REASON_UNSPECIFIED = 0;
+   */
+  UNSPECIFIED = 0,
+
+  /**
+   * @generated from enum value: ORDER_UPDATE_REASON_USER_REQUEST = 1;
+   */
+  USER_REQUEST = 1,
+
+  /**
+   * @generated from enum value: ORDER_UPDATE_REASON_NO_LIQUIDITY = 2;
+   */
+  NO_LIQUIDITY = 2,
+
+  /**
+   * @generated from enum value: ORDER_UPDATE_REASON_IOC_REMAINDER = 3;
+   */
+  IOC_REMAINDER = 3,
+
+  /**
+   * @generated from enum value: ORDER_UPDATE_REASON_SLOT_ENDED = 4;
+   */
+  SLOT_ENDED = 4,
+
+  /**
+   * @generated from enum value: ORDER_UPDATE_REASON_ORDER_EXPIRED = 5;
+   */
+  ORDER_EXPIRED = 5,
+
+  /**
+   * @generated from enum value: ORDER_UPDATE_REASON_INVALID_ORDER = 6;
+   */
+  INVALID_ORDER = 6,
+
+  /**
+   * @generated from enum value: ORDER_UPDATE_REASON_UNKNOWN_ORDER = 7;
+   */
+  UNKNOWN_ORDER = 7,
+}
+
+/**
+ * Describes the enum gridx.order.v1.OrderUpdateReason.
+ */
+export const OrderUpdateReasonSchema: GenEnum<OrderUpdateReason> = /*@__PURE__*/
+  enumDesc(file_gridx_order_v1_order_update_events, 1);
 

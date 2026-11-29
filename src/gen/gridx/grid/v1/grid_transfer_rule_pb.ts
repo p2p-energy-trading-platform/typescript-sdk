@@ -12,7 +12,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file gridx/grid/v1/grid_transfer_rule.proto.
  */
 export const file_gridx_grid_v1_grid_transfer_rule: GenFile = /*@__PURE__*/
-  fileDesc("CiZncmlkeC9ncmlkL3YxL2dyaWRfdHJhbnNmZXJfcnVsZS5wcm90bxINZ3JpZHguZ3JpZC52MSLmAQoQR3JpZFRyYW5zZmVyUnVsZRIPCgdhbGxvd2VkGAMgASgIEhgKEGdyaWRfZmVlX3Blcl9rd2gYBCABKAMSDwoHdmVyc2lvbhgFIAEoDRIuCgp1cGRhdGVkX2F0GAYgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcBIbChNzZWxsZXJfZ3JpZF96b25lX2lkGAcgASgNEhoKEmJ1eWVyX2dyaWRfem9uZV9pZBgIIAEoDUoECAEQAkoECAIQA1IQc2VsbGVyX2dyaWRfem9uZVIPYnV5ZXJfZ3JpZF96b25lQkhaRmdpdGh1Yi5jb20vcDJwLWVuZXJneS10cmFkaW5nLXBsYXRmb3JtL2dvLXNkay9nZW4vZ3JpZHgvZ3JpZC92MTtncmlkdjFiBnByb3RvMw", [file_google_protobuf_timestamp]);
+  fileDesc("CiZncmlkeC9ncmlkL3YxL2dyaWRfdHJhbnNmZXJfcnVsZS5wcm90bxINZ3JpZHguZ3JpZC52MSLoAQoQR3JpZFRyYW5zZmVyUnVsZRIPCgdhbGxvd2VkGAMgASgIEhgKEGdyaWRfZmVlX3Blcl9rd2gYBCABKAMSDwoHdmVyc2lvbhgFIAEoDRIuCgp1cGRhdGVkX2F0GAYgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcBIWCg5zZWxsZXJfZ3JpZF9pZBgJIAEoCRIVCg1idXllcl9ncmlkX2lkGAogASgJSgQIARACSgQIAhADSgQIBxAISgQICBAJUhBzZWxsZXJfZ3JpZF96b25lUg9idXllcl9ncmlkX3pvbmVCSFpGZ2l0aHViLmNvbS9wMnAtZW5lcmd5LXRyYWRpbmctcGxhdGZvcm0vZ28tc2RrL2dlbi9ncmlkeC9ncmlkL3YxO2dyaWR2MWIGcHJvdG8z", [file_google_protobuf_timestamp]);
 
 /**
  * @generated from message gridx.grid.v1.GridTransferRule
@@ -39,14 +39,14 @@ export type GridTransferRule = Message<"gridx.grid.v1.GridTransferRule"> & {
   updatedAt?: Timestamp | undefined;
 
   /**
-   * @generated from field: uint32 seller_grid_zone_id = 7;
+   * @generated from field: string seller_grid_id = 9;
    */
-  sellerGridZoneId: number;
+  sellerGridId: string;
 
   /**
-   * @generated from field: uint32 buyer_grid_zone_id = 8;
+   * @generated from field: string buyer_grid_id = 10;
    */
-  buyerGridZoneId: number;
+  buyerGridId: string;
 };
 
 /**
