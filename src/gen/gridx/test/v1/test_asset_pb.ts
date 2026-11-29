@@ -10,7 +10,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file gridx/test/v1/test_asset.proto.
  */
 export const file_gridx_test_v1_test_asset: GenFile = /*@__PURE__*/
-  fileDesc("Ch5ncmlkeC90ZXN0L3YxL3Rlc3RfYXNzZXQucHJvdG8SDWdyaWR4LnRlc3QudjEiQAoJVGVzdE1vbmV5EhUKDWN1cnJlbmN5X2NvZGUYASABKAkSDQoFdW5pdHMYAiABKAMSDQoFbmFub3MYAyABKAUiXAoJVGVzdEFzc2V0EgwKBG5hbWUYASABKAkSDQoFcHJpY2UYAiABKAMSDAoEdHlwZRgDIAEoCRISCgp0ZXN0X3ByaWNlGAQgASgFEhAKCGZpeF9idW1wGAUgASgJQkhaRmdpdGh1Yi5jb20vcDJwLWVuZXJneS10cmFkaW5nLXBsYXRmb3JtL2dvLXNkay9nZW4vZ3JpZHgvdGVzdC92MTt0ZXN0djFiBnByb3RvMw");
+  fileDesc("Ch5ncmlkeC90ZXN0L3YxL3Rlc3RfYXNzZXQucHJvdG8SDWdyaWR4LnRlc3QudjEiQAoJVGVzdE1vbmV5EhUKDWN1cnJlbmN5X2NvZGUYASABKAkSDQoFdW5pdHMYAiABKAMSDQoFbmFub3MYAyABKAUiXAoJVGVzdEFzc2V0EgwKBG5hbWUYASABKAkSDQoFcHJpY2UYAiABKAMSDAoEdHlwZRgDIAEoCRISCgp0ZXN0X3ByaWNlGAQgASgFEhAKCGZpeF9idW1wGAUgASgJIh4KDlRlc3RBc3NldEV4dHJhEgwKBG5hbWUYASABKAlCSFpGZ2l0aHViLmNvbS9wMnAtZW5lcmd5LXRyYWRpbmctcGxhdGZvcm0vZ28tc2RrL2dlbi9ncmlkeC90ZXN0L3YxO3Rlc3R2MWIGcHJvdG8z");
 
 /**
  * Test proto files
@@ -77,4 +77,21 @@ export type TestAsset = Message<"gridx.test.v1.TestAsset"> & {
  */
 export const TestAssetSchema: GenMessage<TestAsset> = /*@__PURE__*/
   messageDesc(file_gridx_test_v1_test_asset, 1);
+
+/**
+ * @generated from message gridx.test.v1.TestAssetExtra
+ */
+export type TestAssetExtra = Message<"gridx.test.v1.TestAssetExtra"> & {
+  /**
+   * @generated from field: string name = 1;
+   */
+  name: string;
+};
+
+/**
+ * Describes the message gridx.test.v1.TestAssetExtra.
+ * Use `create(TestAssetExtraSchema)` to create a new message.
+ */
+export const TestAssetExtraSchema: GenMessage<TestAssetExtra> = /*@__PURE__*/
+  messageDesc(file_gridx_test_v1_test_asset, 2);
 
