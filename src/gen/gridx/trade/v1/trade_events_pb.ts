@@ -12,7 +12,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file gridx/trade/v1/trade_events.proto.
  */
 export const file_gridx_trade_v1_trade_events: GenFile = /*@__PURE__*/
-  fileDesc("CiFncmlkeC90cmFkZS92MS90cmFkZV9ldmVudHMucHJvdG8SDmdyaWR4LnRyYWRlLnYxIogDCg1UcmFkZUV4ZWN1dGVkEhAKCGV2ZW50X2lkGAEgASgJEhAKCHRyYWRlX2lkGAIgASgEEhUKDWJ1eWVyX3VzZXJfaWQYDiABKAkSFgoOc2VsbGVyX3VzZXJfaWQYDyABKAkSFwoPZXhlY3V0aW9uX3ByaWNlGAkgASgDEhgKEGdyaWRfZmVlX3Blcl9rd2gYCiABKAMSEAoIcXVhbnRpdHkYCyABKAMSGQoRZ3JpZF9ydWxlX3ZlcnNpb24YDCABKA0SLwoLZXhlY3V0ZWRfYXQYDSABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wEhUKDWJ1eWVyX2dyaWRfaWQYECABKAkSFgoOc2VsbGVyX2dyaWRfaWQYESABKAkSFAoMYnV5X29yZGVyX2lkGBIgASgJEhUKDXNlbGxfb3JkZXJfaWQYEyABKAlKBAgDEARKBAgEEAVKBAgFEAZKBAgGEAdKBAgHEAhKBAgIEAlSCGJ1eWVyX2lkUglzZWxsZXJfaWRCTVpLZ2l0aHViLmNvbS9wMnAtZW5lcmd5LXRyYWRpbmctcGxhdGZvcm0vZ28tc2RrL3YyL2dlbi9ncmlkeC90cmFkZS92MTt0cmFkZXYxYgZwcm90bzM", [file_google_protobuf_timestamp]);
+  fileDesc("CiFncmlkeC90cmFkZS92MS90cmFkZV9ldmVudHMucHJvdG8SDmdyaWR4LnRyYWRlLnYxIo4DCg1UcmFkZUV4ZWN1dGVkEhAKCGV2ZW50X2lkGAEgASgJEhUKDWJ1eWVyX3VzZXJfaWQYDiABKAkSFgoOc2VsbGVyX3VzZXJfaWQYDyABKAkSFwoPZXhlY3V0aW9uX3ByaWNlGAkgASgDEhgKEGdyaWRfZmVlX3Blcl9rd2gYCiABKAMSEAoIcXVhbnRpdHkYCyABKAMSGQoRZ3JpZF9ydWxlX3ZlcnNpb24YDCABKA0SLwoLZXhlY3V0ZWRfYXQYDSABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wEhUKDWJ1eWVyX2dyaWRfaWQYECABKAkSFgoOc2VsbGVyX2dyaWRfaWQYESABKAkSFAoMYnV5X29yZGVyX2lkGBIgASgJEhUKDXNlbGxfb3JkZXJfaWQYEyABKAkSEAoIdHJhZGVfaWQYFCABKAlKBAgCEANKBAgDEARKBAgEEAVKBAgFEAZKBAgGEAdKBAgHEAhKBAgIEAlSCGJ1eWVyX2lkUglzZWxsZXJfaWRCTVpLZ2l0aHViLmNvbS9wMnAtZW5lcmd5LXRyYWRpbmctcGxhdGZvcm0vZ28tc2RrL3YyL2dlbi9ncmlkeC90cmFkZS92MTt0cmFkZXYxYgZwcm90bzM", [file_google_protobuf_timestamp]);
 
 /**
  * @generated from message gridx.trade.v1.TradeExecuted
@@ -22,11 +22,6 @@ export type TradeExecuted = Message<"gridx.trade.v1.TradeExecuted"> & {
    * @generated from field: string event_id = 1;
    */
   eventId: string;
-
-  /**
-   * @generated from field: uint64 trade_id = 2;
-   */
-  tradeId: bigint;
 
   /**
    * @generated from field: string buyer_user_id = 14;
@@ -92,6 +87,13 @@ export type TradeExecuted = Message<"gridx.trade.v1.TradeExecuted"> & {
    * @generated from field: string sell_order_id = 19;
    */
   sellOrderId: string;
+
+  /**
+   * UUID
+   *
+   * @generated from field: string trade_id = 20;
+   */
+  tradeId: string;
 };
 
 /**
